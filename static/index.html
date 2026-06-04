@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Project Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="header" style="display:none">
+    <div class="header-inner">
+      <div class="logo">⚡ TaskFlow</div>
+      <nav class="header-nav" id="headerNav"></nav>
+      <div class="header-actions">
+        <button class="notif-btn" onclick="toggleNotifications()" id="notifBtn">
+          🔔 <span class="notif-badge" id="notifBadge" style="display:none">0</span>
+        </button>
+        <div class="user-chip" id="userChip"></div>
+        <button class="btn btn-ghost" onclick="logout()">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NOTIFICATIONS PANEL -->
+  <div class="notif-panel" id="notifPanel" style="display:none">
+    <div class="notif-header">
+      <span>Notifications</span>
+      <button onclick="markAllRead()">Mark all read</button>
+    </div>
+    <div id="notifList"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- MAIN -->
+  <main id="main"></main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+  <div class="modal" id="modal"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
